@@ -5,6 +5,7 @@
 ![Google Gemini](https://shields.io)
 ![PyQt6](https://shields.io)
 
+
 A **Sexta-Feira** é uma assistente pessoal de Inteligência Artificial desenvolvida para Windows que controla o computador por comandos de voz naturais. Construída em Python e empacotada como um **executável portátil (`.exe`)**, ela não exige instalação de Python ou bibliotecas adicionais para rodar em qualquer PC.
 
 ---
