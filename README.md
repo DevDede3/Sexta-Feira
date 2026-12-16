@@ -53,7 +53,7 @@ Como o projeto já está compilado em executável, basta seguir estes passos:
      setx GEMINI_API_KEY "COLE_SUA_CHAVE_AQUI"
      ```
 4. **Execute a Sexta-Feira:**
-   * Abra a pasta `SextaFeira` e dê dois cliques em **`SextaFeira.exe`**.
+   * Baixe o ZIP clicando em [SextaFeira.exe](https://github.com/DevDede3/Sexta-feira/releases/download/v1.0.0/Sexta.Feira.zip), extraia-o e dê dois cliques no arquivo `SextaFeira.exe` dentro da pasta.
    * *(Caso o Windows SmartScreen exiba um aviso por ser um app independente, clique em **Mais informações** > **Executar assim mesmo**).*
 5. **Ative o Início Automático com o Windows (Opcional):**
    * Clique sobre o ícone do robô flutuante na tela para abrir o painel de configurações e marque a opção **"Iniciar junto com o Windows"**.
@@ -74,4 +74,4 @@ Como o projeto já está compilado em executável, basta seguir estes passos:
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **André Montes** — [@DevDede3](https://github.com)
+Desenvolvido por **André Ricardo** — [@DevDede3](https://github.com)
